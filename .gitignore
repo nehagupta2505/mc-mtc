@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Results / traces (ignore large generated outputs)
+*Trace*.txt
+*Stats*.txt
+*.log
+*.pcap
+*.pcapng
+
+# Build artefacts
+build/
+cmake-cache/
+CMakeCache.txt
